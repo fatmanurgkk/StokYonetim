@@ -37,7 +37,7 @@ StokYonetim/
 1. [Qt](https://www.qt.io/download-open-source) ve Qt Creator'ı kurun (Qt 6).
 2. Bu projeyi indirin:
    ```
-   git clone https://github.com/KULLANICI_ADIN/StokYonetim.git
+   git clone https://github.com/fatmanurgkk/StokYonetim.git
    ```
 3. Qt Creator'da **File → Open File or Project** ile `CMakeLists.txt` dosyasını açın.
 4. Sol alttaki **Run** butonuna basın.
